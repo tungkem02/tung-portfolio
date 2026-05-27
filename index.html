@@ -7,60 +7,91 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vu Hoang Tung | Portfolio</title>
-    <meta name="description"
-        content="Portfolio website of Vu Hoang Tung, Information Systems student with web and database projects.">
+    <title>Hoang Vu Tung | Portfolio</title>
+    <meta name="description" content="Portfolio website of Hoang Vu Tung, Information Systems student with web and database projects.">
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-    <header>
-        <nav class="navbar">
+    <header class="site-header">
+        <div class="container header-inner">
             <div class="brand">
-                <span class="logo">Vu Hoang Tung</span>
+                <span class="logo">Hoang Vu Tung</span>
                 <span class="role">Information Systems Student</span>
             </div>
 
             <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu">
-                ☰
+                <span></span>
+                <span></span>
+                <span></span>
             </button>
 
-            <ul class="nav-links" id="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+            <nav>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
     <main>
         <section id="home" class="hero">
-            <div class="hero-content fade-in">
-                <p class="eyebrow">Hello there!</p>
-                <div class="profile-img">
-                    <img src="image/profile.jpg" alt="Profile">
+            <div class="container hero-grid">
+                <div class="hero-copy reveal">
+                    <span class="eyebrow">Hi, I'm Hoang Vu Tung</span>
+                    <h1>Information Systems Student</h1>
+                    <p>Building practical applications with Java, SQL, HTML, CSS, and JavaScript. I enjoy clean design,
+                        strong data structure, and responsive web experiences.</p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn">View Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
                 </div>
-                <h1>I'm Hoang Vu Tung</h1>
-                <p class="hero-copy">Information Systems student building useful applications with Java, SQL, HTML, CSS,
-                    and JavaScript.</p>
-                <a href="#projects" class="btn">View Projects</a>
+                <div class="hero-panel reveal">
+                    <div class="hero-card">
+                        <div class="hero-avatar">
+                            <img src="image/profile.jpg" alt="Vu Hoang Tung">
+                        </div>
+                        <div class="hero-info">
+                            <p>Information Systems Student</p>
+                            <strong>Web & Database Projects</strong>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
         <section id="about" class="section">
-            <div class="section-inner fade-in">
-                <h2>About Me</h2>
-                <p>I am an Information Systems student who enjoys learning new technologies and turning ideas into
-                    working applications. My focus is on programming, databases, and web development with a strong
-                    interest in clean user experiences.</p>
+            <div class="container section-inner reveal">
+                <div class="section-heading">
+                    <h2>About Me</h2>
+                    <p>I am an Information Systems student who enjoys learning new technologies and turning ideas
+                        into working applications. My focus is on programming, databases, and web development with a strong
+                        interest in clean user experiences.</p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <h3>Education</h3>
+                        <p>Information Systems student working on academic and real-world software projects.</p>
+                    </div>
+                    <div class="about-card">
+                        <h3>Strengths</h3>
+                        <p>Problem-solving, database design, object-oriented programming, and responsive UI.</p>
+                    </div>
+                </div>
             </div>
         </section>
 
         <section id="skills" class="section dark-section">
-            <div class="section-inner fade-in">
-                <h2>Skills</h2>
+            <div class="container section-inner reveal">
+                <div class="section-heading">
+                    <h2>Skills</h2>
+                    <p>Core tools and technologies I use to build strong applications and interfaces.</p>
+                </div>
                 <div class="skills-container">
                     <div class="skill-card">HTML</div>
                     <div class="skill-card">CSS</div>
@@ -73,278 +104,66 @@
         </section>
 
         <section id="projects" class="section">
-            <div class="section-inner fade-in">
-                <h2>Projects</h2>
+            <div class="container section-inner reveal">
+                <div class="section-heading">
+                    <h2>Projects</h2>
+                    <p>Some of the projects I have built while learning and practicing software development.</p>
+                </div>
                 <div class="projects-container">
-                    <article class="project-card fade-in">
+                    <article class="project-card">
                         <h3>Student Management System</h3>
                         <p>A Java application for managing students, courses, and academic records with clean data
                             organization.</p>
                     </article>
-                    <article class="project-card fade-in">
+                    <article class="project-card">
                         <h3>Restaurant Database</h3>
-                        <p>A SQL-based restaurant management database to store orders, menus, and customer information.
-                        </p>
+                        <p>A SQL-based restaurant management database to store orders, menus, and customer information.</p>
                     </article>
-                    <article class="project-card fade-in">
+                    <article class="project-card">
                         <h3>Java Linked List Project</h3>
-                        <p>A Java data structure project that demonstrates linked list operations, insertions, and
-                            traversal.</p>
+                        <p>A Java data structure project that demonstrates linked list operations, insertions, and traversal.</p>
                     </article>
-                    <article class="project-card fade-in">
+                    <article class="project-card">
                         <h3>Portfolio Website</h3>
-                        <p>A responsive portfolio website that shows projects, skills, and contact details with modern
-                            styling.</p>
+                        <p>A responsive portfolio website that shows projects, skills, and contact details with modern styling.</p>
                     </article>
                 </div>
             </div>
         </section>
 
         <section id="contact" class="section dark-section">
-            <div class="section-inner fade-in">
-                <h2>Contact</h2>
-                <p>Email: <a href="mailto:vuhoangtung@example.com">vuhoangtung@example.com</a></p>
-                <p>GitHub: <a href="https://github.com/vuhoangtung" target="_blank"
-                        rel="noreferrer">github.com/vuhoangtung</a></p>
+            <div class="container section-inner reveal">
+                <div class="section-heading">
+                    <h2>Contact</h2>
+                    <p>Let's connect. Send an email or visit my GitHub profile to see more of my work.</p>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <h3>Email</h3>
+                        <p><a href="mailto:vuhoangtung@example.com">tittungsu2k5@gmail.com</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <h3>GitHub</h3>
+                        <p><a href="https://github.com/tungkem02" target="_blank" rel="noreferrer">https://github.com/tungkem02</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <h3>Facebook</h3>
+                        <p><a href="https://facebook.com/hoangvu.tung.79" target="_blank" rel="noreferrer">https://www.facebook.com/hoangvu.tung.79/</a></p>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
 
-    <footer>
-        <p>© 2026 Vu Hoang Tung. All Rights Reserved.</p>
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 2026 Hoang Vu Tung. All Rights Reserved.</p>
+        </div>
     </footer>
 
     <script src="app.js"></script>
 </body>
 
 </html>
-```
 
----
 
-# styles.css
-
-```css
-* {
-margin: 0;
-padding: 0;
-box-sizing: border-box;
-font-family: Arial, sans-serif;
-}
-
-html {
-scroll-behavior: smooth;
-}
-
-body {
-background-color: #071426;
-color: white;
-line-height: 1.6;
-}
-
-/* Navbar */
-.navbar {
-display: flex;
-justify-content: space-between;
-align-items: center;
-padding: 20px 10%;
-background-color: #0b1d35;
-position: fixed;
-width: 100%;
-top: 0;
-z-index: 1000;
-}
-
-.logo {
-color: #4da3ff;
-}
-
-.nav-links {
-display: flex;
-list-style: none;
-}
-
-.nav-links li {
-margin-left: 20px;
-}
-
-.nav-links a {
-text-decoration: none;
-color: white;
-transition: 0.3s;
-}
-
-.nav-links a:hover {
-color: #4da3ff;
-}
-
-.menu-toggle {
-display: none;
-font-size: 28px;
-cursor: pointer;
-}
-
-/* Hero Section */
-.hero {
-height: 100vh;
-display: flex;
-justify-content: center;
-align-items: center;
-text-align: center;
-padding: 20px;
-}
-
-.hero h1 {
-font-size: 60px;
-color: #4da3ff;
-}
-
-.hero p {
-font-size: 24px;
-margin: 15px 0;
-}
-
-.btn {
-display: inline-block;
-padding: 12px 24px;
-background-color: #4da3ff;
-color: white;
-text-decoration: none;
-border-radius: 8px;
-transition: 0.3s;
-}
-
-.btn:hover {
-background-color: #2b7dd6;
-}
-
-/* Sections */
-.section {
-padding: 100px 10%;
-text-align: center;
-}
-
-.section h2 {
-font-size: 36px;
-margin-bottom: 30px;
-color: #4da3ff;
-}
-
-.dark-section {
-background-color: #0b1d35;
-}
-
-/* Skills */
-.skills-container {
-display: flex;
-justify-content: center;
-flex-wrap: wrap;
-gap: 20px;
-}
-
-.skill-card {
-background-color: #102947;
-padding: 20px 30px;
-border-radius: 10px;
-transition: 0.3s;
-}
-
-.skill-card:hover {
-transform: translateY(-5px);
-background-color: #16395f;
-}
-
-/* Projects */
-.projects-container {
-display: grid;
-grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-gap: 20px;
-}
-
-.project-card {
-background-color: #102947;
-padding: 25px;
-border-radius: 12px;
-transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.project-card:hover {
-transform: translateY(-10px) scale(1.03);
-box-shadow: 0 10px 20px rgba(0,0,0,0.4);
-}
-
-.project-card h3 {
-color: #4da3ff;
-margin-bottom: 10px;
-}
-
-/* Contact */
-#contact p {
-margin: 10px 0;
-}
-
-/* Footer */
-footer {
-text-align: center;
-padding: 20px;
-background-color: #06101d;
-}
-
-/* Responsive */
-@media (max-width: 768px) {
-
-.nav-links {
-display: none;
-flex-direction: column;
-position: absolute;
-top: 70px;
-right: 0;
-width: 100%;
-background-color: #0b1d35;
-text-align: center;
-padding: 20px 0;
-}
-
-.nav-links.active {
-display: flex;
-}
-
-.nav-links li {
-margin: 15px 0;
-}
-
-.menu-toggle {
-display: block;
-}
-
-.hero h1 {
-font-size: 40px;
-}
-
-.hero p {
-font-size: 20px;
-}
-}
-```
-
----
-
-# app.js
-
-```javascript
-const menuToggle = document.getElementById('menu-toggle');
-const navLinks = document.querySelector('.nav-links');
-
-menuToggle.addEventListener('click', () => {
-navLinks.classList.toggle('active');
-});
-
-// Close mobile menu when clicking a link
-const links = document.querySelectorAll('.nav-links a');
-
-links.forEach(link => {
-link.addEventListener('click', () => {
-navLinks.classList.remove('active');
-});
-});
-```
